@@ -1,1 +1,1 @@
-# QuizCore
+# quiz_core
